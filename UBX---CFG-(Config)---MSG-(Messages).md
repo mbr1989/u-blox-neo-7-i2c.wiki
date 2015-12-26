@@ -1,0 +1,1 @@
+UBX - CFG (Config) - MSG (Messages)
